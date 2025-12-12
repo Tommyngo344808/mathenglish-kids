@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MathEnglish Kids</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Quicksand', 'sans-serif'], // Changed to Quicksand for a friendly rounded look
+              comic: ['"Comic Neue"', 'cursive'],
+            },
+            colors: {
+              primary: {
+                DEFAULT: '#4F46E5', // Indigo
+                light: '#818CF8',
+                dark: '#3730A3',
+              },
+              fun: {
+                green: '#22C55E', // Vivid Green
+                yellow: '#EAB308', // Vivid Yellow
+                red: '#EF4444', // Red
+                pink: '#F472B6', // Pink
+                blue: '#3B82F6', // Blue
+                purple: '#A855F7', // Purple
+                orange: '#F97316', // Orange
+              }
+            },
+            borderRadius: {
+              'xl': '1rem',
+              '2xl': '1.5rem',
+              '3xl': '2rem',
+            },
+            boxShadow: {
+              'b-4': '0 4px 0',
+              'b-6': '0 6px 0',
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #F0F9FF; /* Light blue tint */
+        /* Polka dot pattern */
+        background-image: radial-gradient(#bfdbfe 2px, transparent 2px);
+        background-size: 24px 24px;
+        min-height: 100vh;
+      }
+      
+      /* Hide scrollbar for clean UI */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.1/",
+    "react": "https://aistudiocdn.com/react@^19.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.1/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.556.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.10.1",
+    "zustand": "https://aistudiocdn.com/zustand@^5.0.3",
+    "clsx": "https://aistudiocdn.com/clsx@^2.1.1",
+    "tailwind-merge": "https://aistudiocdn.com/tailwind-merge@^2.5.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

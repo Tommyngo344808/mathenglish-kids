@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Audio Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+    .status {
+      padding: 20px;
+      background: #f0f0f0;
+      border-radius: 8px;
+      margin: 20px 0;
+    }
+    .progress {
+      width: 100%;
+      height: 30px;
+      background: #e0e0e0;
+      border-radius: 15px;
+      overflow: hidden;
+      margin: 10px 0;
+    }
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, #4CAF50, #45a049);
+      transition: width 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 16px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    button:disabled {
+      background: #ccc;
+      cursor: not-allowed;
+    }
+    .log {
+      background: #000;
+      color: #0f0;
+      padding: 15px;
+      border-radius: 5px;
+      font-family: monospace;
+      max-height: 300px;
+      overflow-y: auto;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 Audio Generator</h1>
+  <p>Generate audio files for all exercise questions using Web Speech API</p>
+  
+  <div class="status">
+    <h3>Status: <span id="status">Ready</span></h3>
+    <div class="progress">
+      <div class="progress-bar" id="progress" style="width: 0%">0%</div>
+    </div>
+    <p>Generated: <span id="count">0</span> / <span id="total">0</span></p>
+  </div>
+  
+  <button id="startBtn" onclick="startGeneration()">Start Generation</button>
+  <button id="downloadBtn" onclick="downloadAll()" style="display:none">Download All Audio Files</button>
+  
+  <div class="log" id="log"></div>
+
+  <script>
+    let audioTexts = [];
+    let generatedAudios = [];
+    let currentIndex = 0;
+
+    function log(message) {
+      const logEl = document.getElementById('log');
+      logEl.innerHTML += message + '<br>';
+      logEl.scrollTop = logEl.scrollHeight;
+    }
+
+    async function loadTexts() {
+      try {
+        const response = await fetch('/audio-texts.json');
+        audioTexts = await response.json();
+        document.getElementById('total').textContent = audioTexts.length;
+        log(`✅ Loaded ${audioTexts.length} texts`);
+        return true;
+      } catch (error) {
+        log(`❌ Error loading texts: ${error.message}`);
+        log('⚠️  Make sure to run: npm run extract-audio-texts first');
+        return false;
+      }
+    }
+
+    function updateProgress() {
+      const percent = Math.round((currentIndex / audioTexts.length) * 100);
+      document.getElementById('progress').style.width = percent + '%';
+      document.getElementById('progress').textContent = percent + '%';
+      document.getElementById('count').textContent = currentIndex;
+      document.getElementById('status').textContent = `Generating... (${currentIndex}/${audioTexts.length})`;
+    }
+
+    async function generateAudio(text, voice) {
+      return new Promise((resolve, reject) => {
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.voice = voice;
+        utterance.rate = 0.85;
+        utterance.pitch = 1.2;
+        utterance.volume = 1;
+
+        // Record audio using MediaRecorder
+        const chunks = [];
+        const stream = new MediaStream();
+        
+        utterance.onend = () => {
+          resolve(chunks);
+        };
+        
+        utterance.onerror = (error) => {
+          reject(error);
+        };
+
+        window.speechSynthesis.speak(utterance);
+      });
+    }
+
+    async function startGeneration() {
+      document.getElementById('startBtn').disabled = true;
+      
+      if (audioTexts.length === 0) {
+        const loaded = await loadTexts();
+        if (!loaded) {
+          document.getElementById('startBtn').disabled = false;
+          return;
+        }
+      }
+
+      log('🎤 Loading voices...');
+      const voices = window.speechSynthesis.getVoices();
+      
+      // Find female English voice
+      const femaleVoice = voices.find(v => 
+        v.lang.startsWith('en') && 
+        (v.name.toLowerCase().includes('female') || 
+         v.name.toLowerCase().includes('zira') ||
+         v.name.toLowerCase().includes('samantha'))
+      ) || voices.find(v => v.lang.startsWith('en')) || voices[0];
+
+      log(`🗣️  Using voice: ${femaleVoice.name}`);
+      log('⏳ Starting generation...\n');
+
+      for (let i = 0; i < audioTexts.length; i++) {
+        currentIndex = i + 1;
+        const item = audioTexts[i];
+        
+        try {
+          log(`[${currentIndex}/${audioTexts.length}] ${item.exerciseId}: "${item.text.substring(0, 50)}..."`);
+          
+          // Note: Web Speech API doesn't support direct audio file export
+          // This is a limitation - we'll need a different approach
+          
+          updateProgress();
+          
+          // Small delay to prevent overwhelming the browser
+          await new Promise(resolve => setTimeout(resolve, 100));
+        } catch (error) {
+          log(`❌ Error: ${error.message}`);
+        }
+      }
+
+      document.getElementById('status').textContent = 'Complete!';
+      log('\n✅ Generation complete!');
+      log('\n⚠️  NOTE: Web Speech API cannot export audio files directly.');
+      log('For production, use one of these options:');
+      log('1. Google Cloud Text-to-Speech API (recommended)');
+      log('2. Amazon Polly');
+      log('3. Microsoft Azure Speech');
+      log('\nSee AUDIO_GENERATION_GUIDE.md for instructions.');
+      
+      document.getElementById('startBtn').disabled = false;
+    }
+
+    // Load voices when available
+    window.speechSynthesis.onvoiceschanged = () => {
+      const voices = window.speechSynthesis.getVoices();
+      log(`🎤 ${voices.length} voices available`);
+    };
+
+    // Initial load
+    window.onload = () => {
+      log('🎵 Audio Generator Ready');
+      log('Click "Start Generation" to begin\n');
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Audio Files</title>
+</head>
+<body>
+    <h1>Test Pre-Generated Audio</h1>
+    <p>Testing if audio files are accessible...</p>
+    
+    <h2>Test 1: Direct Audio Tag</h2>
+    <audio controls src="/audio/g1-m1-l1-ex1-en.mp3">
+        Your browser does not support audio.
+    </audio>
+    
+    <h2>Test 2: JavaScript Audio</h2>
+    <button onclick="testAudio()">Play Audio</button>
+    <div id="result"></div>
+    
+    <script>
+        function testAudio() {
+            const audio = new Audio('/audio/g1-m1-l1-ex1-en.mp3');
+            const result = document.getElementById('result');
+            
+            audio.oncanplaythrough = () => {
+                result.innerHTML = '✅ Audio loaded successfully!';
+                audio.play();
+            };
+            
+            audio.onerror = (error) => {
+                result.innerHTML = '❌ Audio failed to load: ' + error;
+            };
+        }
+        
+        // Auto test on load
+        window.onload = () => {
+            console.log('Testing audio path: /audio/g1-m1-l1-ex1-en.mp3');
+            testAudio();
+        };
+    </script>
+</body>
+</html>

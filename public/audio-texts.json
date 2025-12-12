@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "g1-m1-l1-ex1-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex1",
+    "text": "How many apples do you see?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex2-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex2",
+    "text": "Count the stars. How many?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex3-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex3",
+    "text": "How many circles are filled in the ten frame?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex4-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex4",
+    "text": "Look at the number bond. What is the missing part?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex5-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex5",
+    "text": "What is 2 + 1?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex6-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex6",
+    "text": "Which number is greater?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex7-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex7",
+    "text": "Tom has 2 toy cars. His friend gives him 3 more toy cars. How many toy cars does Tom have now?",
+    "language": "en",
+    "filename": "g1-m1-l1-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l1-ex8-en",
+    "lessonId": "g1-m1-l1-cpa",
+    "exerciseId": "g1-m1-l1-ex8",
+    "text": "Match the numbers with the words",
+    "language": "en",
+    "filename": "g1-m1-l1-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex1-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex1",
+    "text": "How many stars do you see?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex2-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex2",
+    "text": "Count the balloons. How many?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex3-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex3",
+    "text": "Look at the ten frame. How many circles are filled?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex4-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex4",
+    "text": "What is the missing part in this number bond?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex5-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex5",
+    "text": "What is 5 + 3?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex6-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex6",
+    "text": "Put these numbers in order from smallest to largest",
+    "language": "en",
+    "filename": "g1-m1-l2-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex7-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex7",
+    "text": "Sarah has 4 red flowers and 3 yellow flowers. How many flowers does Sarah have in total?",
+    "language": "en",
+    "filename": "g1-m1-l2-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l2-ex8-en",
+    "lessonId": "g1-m1-l2-cpa",
+    "exerciseId": "g1-m1-l2-ex8",
+    "text": "Match the numbers with the words",
+    "language": "en",
+    "filename": "g1-m1-l2-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex1-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex1",
+    "text": "Count the hearts. How many?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex2-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex2",
+    "text": "Count all the stars. How many?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex3-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex3",
+    "text": "Look at the ten frames. How many circles in total?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex4-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex4",
+    "text": "This number bond shows 15. What is the missing part?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex5-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex5",
+    "text": "What is 10 + 2?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex6-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex7-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex7",
+    "text": "There are 10 children playing in the park. 3 more children join them. How many children are playing now?",
+    "language": "en",
+    "filename": "g1-m1-l3-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l3-ex8-en",
+    "lessonId": "g1-m1-l3-cpa",
+    "exerciseId": "g1-m1-l3-ex8",
+    "text": "Match the numbers with the words",
+    "language": "en",
+    "filename": "g1-m1-l3-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex1-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex1",
+    "text": "Count the apples. How many?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex2-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex2",
+    "text": "Count all the flowers. How many?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex3-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex3",
+    "text": "Look at the ten frames. How many circles in total?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex4-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex4",
+    "text": "This number bond shows 20. What is the missing part?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex5-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex5",
+    "text": "What is 10 + 9?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex6-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex6",
+    "text": "Put these numbers in order from smallest to largest",
+    "language": "en",
+    "filename": "g1-m1-l4-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex7-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex7",
+    "text": "A teacher has 10 red pencils and 8 blue pencils. How many pencils does the teacher have in total?",
+    "language": "en",
+    "filename": "g1-m1-l4-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l4-ex8-en",
+    "lessonId": "g1-m1-l4-cpa",
+    "exerciseId": "g1-m1-l4-ex8",
+    "text": "Match the numbers with the words",
+    "language": "en",
+    "filename": "g1-m1-l4-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex1-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex1",
+    "text": "Tom has 🍎🍎🍎 apples. Lisa has 🍎🍎🍎🍎🍎 apples. Who has more apples?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex2-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex2",
+    "text": "Look at the groups. Which group has FEWER items?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex3-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex3",
+    "text": "Look at the bar model. Which number is greater?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex4-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex4",
+    "text": "Compare the ten frames. Which shows MORE?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex5-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex5",
+    "text": "Which symbol is correct? 17 ___ 14",
+    "language": "en",
+    "filename": "g1-m1-l5-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex6-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex7-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex7",
+    "text": "Maria collected 13 seashells. Her brother collected 16 seashells. Who collected more seashells?",
+    "language": "en",
+    "filename": "g1-m1-l5-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l5-ex8-en",
+    "lessonId": "g1-m1-l5-cpa",
+    "exerciseId": "g1-m1-l5-ex8",
+    "text": "Drag the correct symbol to compare these numbers",
+    "language": "en",
+    "filename": "g1-m1-l5-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex1-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex1",
+    "text": "Which group comes FIRST when we count from smallest to largest?",
+    "language": "en",
+    "filename": "g1-m1-l6-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex2-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex2",
+    "text": "Put these groups in order from SMALLEST to LARGEST",
+    "language": "en",
+    "filename": "g1-m1-l6-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex3-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex3",
+    "text": "What number comes BETWEEN 7 and 9?",
+    "language": "en",
+    "filename": "g1-m1-l6-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex4-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex4",
+    "text": "What number comes AFTER 15?",
+    "language": "en",
+    "filename": "g1-m1-l6-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex5-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex5",
+    "text": "Put these numbers in order from SMALLEST to LARGEST",
+    "language": "en",
+    "filename": "g1-m1-l6-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex6-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex6",
+    "text": "Put these numbers in order from LARGEST to SMALLEST (countdown!)",
+    "language": "en",
+    "filename": "g1-m1-l6-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex7-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex7",
+    "text": "Three friends are racing. Anna finished in 12 seconds, Ben in 8 seconds, and Cara in 15 seconds. Who came FIRST (fastest)?",
+    "language": "en",
+    "filename": "g1-m1-l6-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l6-ex8-en",
+    "lessonId": "g1-m1-l6-cpa",
+    "exerciseId": "g1-m1-l6-ex8",
+    "text": "Fill in the blank: 13, 14, ___, 16, 17",
+    "language": "en",
+    "filename": "g1-m1-l6-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex1-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex1",
+    "text": "Count all the animals. How many?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex2-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex2",
+    "text": "Which group has MORE?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex3-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex3",
+    "text": "Look at the ten frames. How many circles?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex4-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex4",
+    "text": "Look at the number bond. What is the missing part?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex5-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex5",
+    "text": "What is 10 + 7?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex6-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex6",
+    "text": "Put these numbers in order from smallest to largest",
+    "language": "en",
+    "filename": "g1-m1-l7-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex7-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex7",
+    "text": "There are 8 red birds and 6 blue birds in a tree. How many birds are in the tree in total?",
+    "language": "en",
+    "filename": "g1-m1-l7-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l7-ex8-en",
+    "lessonId": "g1-m1-l7-cpa",
+    "exerciseId": "g1-m1-l7-ex8",
+    "text": "Match the numbers with the words - Final review!",
+    "language": "en",
+    "filename": "g1-m1-l7-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex1-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex1",
+    "text": "Count ALL the stars carefully. How many?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex2-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex2",
+    "text": "Which group has the MOST items?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex3-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex3",
+    "text": "Look at the ten frames. How many circles are there?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex4-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex4",
+    "text": "This number bond shows 18. What is the missing part?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex5-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex5",
+    "text": "What is 10 + 10?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex6-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex6",
+    "text": "Put ALL these numbers in order from smallest to largest",
+    "language": "en",
+    "filename": "g1-m1-l8-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex7-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex7",
+    "text": "A library has 10 books on the first shelf and 8 books on the second shelf. How many books are there in total on both shelves?",
+    "language": "en",
+    "filename": "g1-m1-l8-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m1-l8-ex8-en",
+    "lessonId": "g1-m1-l8-cpa",
+    "exerciseId": "g1-m1-l8-ex8",
+    "text": "Final Challenge! Match ALL the numbers with the words!",
+    "language": "en",
+    "filename": "g1-m1-l8-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex1-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex1",
+    "text": "I have 🍎🍎 apples. My friend gives me 🍎🍎🍎 more. How many apples now?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex2-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex2",
+    "text": "Count all: ⭐⭐⭐ and ⭐⭐⭐⭐. How many stars total?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex3-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex3",
+    "text": "Look at the ten frame. The top row has 5 circles filled, and the bottom row has 1 circle filled. What addition does it show?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex4-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex4",
+    "text": "Look at this number bond. What addition sentence does it show?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex5-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex5",
+    "text": "What is 3 + 5?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex6-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex6",
+    "text": "Which addition equals 9?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex7-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex7",
+    "text": "4 birds on a tree. 3 more birds fly to the tree. How many birds now?",
+    "language": "en",
+    "filename": "g1-m2-l1-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l1-ex8-en",
+    "lessonId": "g1-m2-l1-cpa",
+    "exerciseId": "g1-m2-l1-ex8",
+    "text": "Match the addition problems with answers",
+    "language": "en",
+    "filename": "g1-m2-l1-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex1-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex1",
+    "text": "I have 🍎🍎🍎🍎🍎 apples. I eat 🍎🍎 apples. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex2-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex2",
+    "text": "There are ⭐⭐⭐⭐⭐⭐⭐ stars. Cross out ⭐⭐⭐. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex3-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex3",
+    "text": "Look at the ten frame. What subtraction does it show?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex4-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex4",
+    "text": "The number bond shows 9. One part is 4. What is the other part?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex5-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex5",
+    "text": "What is 8 - 3?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex6-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex7-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex7",
+    "text": "There are 9 balloons. 4 balloons pop. How many balloons are left?",
+    "language": "en",
+    "filename": "g1-m2-l2-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l2-ex8-en",
+    "lessonId": "g1-m2-l2-cpa",
+    "exerciseId": "g1-m2-l2-ex8",
+    "text": "Match the subtraction problems with answers",
+    "language": "en",
+    "filename": "g1-m2-l2-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex1-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex1",
+    "text": "Look at the groups: 🎈🎈🎈 and 🎈🎈. How many altogether?",
+    "language": "en",
+    "filename": "g1-m2-l3-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex2-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex2",
+    "text": "Count: 🌟🌟🌟🌟 and 🌟🌟🌟🌟🌟. Total?",
+    "language": "en",
+    "filename": "g1-m2-l3-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex3-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex3",
+    "text": "The ten frame shows addition. What is the answer?",
+    "language": "en",
+    "filename": "g1-m2-l3-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex4-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex4",
+    "text": "Complete the number bonds",
+    "language": "en",
+    "filename": "g1-m2-l3-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex5-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex5",
+    "text": "What is 6 + 3?",
+    "language": "en",
+    "filename": "g1-m2-l3-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex6-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex6",
+    "text": "Sort these additions by their answers",
+    "language": "en",
+    "filename": "g1-m2-l3-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex7-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex7",
+    "text": "A basket has 3 red apples and 5 green apples. How many apples in total?",
+    "language": "en",
+    "filename": "g1-m2-l3-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l3-ex8-en",
+    "lessonId": "g1-m2-l3-cpa",
+    "exerciseId": "g1-m2-l3-ex8",
+    "text": "Match additions that equal 10",
+    "language": "en",
+    "filename": "g1-m2-l3-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex1-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex1",
+    "text": "I have 🍪🍪🍪🍪🍪🍪 cookies. I eat 🍪🍪. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex2-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex2",
+    "text": "There are 🎈🎈🎈🎈🎈🎈🎈🎈 balloons. 3 pop. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex3-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex3",
+    "text": "The ten frame shows subtraction. What is it?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex4-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex4",
+    "text": "Number bond: 10 = ? + 3. Find the missing part.",
+    "language": "en",
+    "filename": "g1-m2-l4-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex5-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex5",
+    "text": "What is 9 - 4?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex6-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex7-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex7",
+    "text": "A tree has 10 birds. 6 birds fly away. How many birds are left?",
+    "language": "en",
+    "filename": "g1-m2-l4-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l4-ex8-en",
+    "lessonId": "g1-m2-l4-cpa",
+    "exerciseId": "g1-m2-l4-ex8",
+    "text": "Match subtractions with answers",
+    "language": "en",
+    "filename": "g1-m2-l4-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex1-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex1",
+    "text": "Look: 🍎🍎 and 🍎🍎🍎 make 🍎🍎🍎🍎🍎. Which fact family?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex2-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex2",
+    "text": "If 3 + 4 = 7, which is also true?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex3-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex3",
+    "text": "The number bond shows 6 = 2 + 4. Which fact belongs?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex4-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex4",
+    "text": "Complete the fact family for 3, 5, 8",
+    "language": "en",
+    "filename": "g1-m2-l5-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex5-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex5",
+    "text": "If 4 + 5 = 9, what is 9 - 5?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex6-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex6",
+    "text": "Which does NOT belong to the 2-7-9 fact family?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex7-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex7",
+    "text": "Tom has 6 toy cars. He gets 3 more. Then he gives 3 away. How many does he have now?",
+    "language": "en",
+    "filename": "g1-m2-l5-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l5-ex8-en",
+    "lessonId": "g1-m2-l5-cpa",
+    "exerciseId": "g1-m2-l5-ex8",
+    "text": "Match fact families",
+    "language": "en",
+    "filename": "g1-m2-l5-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex1-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex1",
+    "text": "🍎🍎 + 🍎🍎🍎 = 🍎🍎🍎🍎🍎. What is the missing number? 2 + ? = 5",
+    "language": "en",
+    "filename": "g1-m2-l6-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex2-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex2",
+    "text": "⭐⭐⭐⭐⭐⭐⭐ - ⭐⭐ = ⭐⭐⭐⭐⭐. What is 7 - ?",
+    "language": "en",
+    "filename": "g1-m2-l6-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex3-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex3",
+    "text": "Look at the ten frame. ? + 3 = 8. Find the missing number.",
+    "language": "en",
+    "filename": "g1-m2-l6-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex4-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex4",
+    "text": "Number bond: 9 = 4 + ?. Find the missing part.",
+    "language": "en",
+    "filename": "g1-m2-l6-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex5-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex5",
+    "text": "Find the missing number: 6 + ? = 10",
+    "language": "en",
+    "filename": "g1-m2-l6-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex6-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex6",
+    "text": "Find the missing number: 10 - ? = 3",
+    "language": "en",
+    "filename": "g1-m2-l6-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex7-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex7",
+    "text": "A box has some pencils. I add 4 pencils. Now there are 9 pencils. How many were in the box at first?",
+    "language": "en",
+    "filename": "g1-m2-l6-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l6-ex8-en",
+    "lessonId": "g1-m2-l6-cpa",
+    "exerciseId": "g1-m2-l6-ex8",
+    "text": "Match equations with missing numbers",
+    "language": "en",
+    "filename": "g1-m2-l6-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex1-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex1",
+    "text": "Add: 🎈🎈🎈🎈 and 🎈🎈🎈. How many total?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex2-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex2",
+    "text": "Subtract: 🍪🍪🍪🍪🍪🍪🍪🍪 take away 🍪🍪🍪. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex3-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex3",
+    "text": "The ten frame shows a number. What is it?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex4-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex4",
+    "text": "Number bond: 10 = 6 + ?. Find the missing part.",
+    "language": "en",
+    "filename": "g1-m2-l7-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex5-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex5",
+    "text": "What is 5 + 4?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex6-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex6",
+    "text": "What is 10 - 6?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex7-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex7",
+    "text": "There are 5 red flowers and 4 yellow flowers in a vase. How many flowers in total?",
+    "language": "en",
+    "filename": "g1-m2-l7-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l7-ex8-en",
+    "lessonId": "g1-m2-l7-cpa",
+    "exerciseId": "g1-m2-l7-ex8",
+    "text": "Match the problems with answers",
+    "language": "en",
+    "filename": "g1-m2-l7-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex1-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex1",
+    "text": "Count all: 🌟🌟🌟🌟🌟 and 🌟🌟🌟🌟. Total?",
+    "language": "en",
+    "filename": "g1-m2-l8-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex2-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex2",
+    "text": "There are 🍎🍎🍎🍎🍎🍎🍎🍎🍎🍎 apples. Take away 🍎🍎🍎🍎. How many left?",
+    "language": "en",
+    "filename": "g1-m2-l8-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex3-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex3",
+    "text": "The ten frame shows addition. What is the answer?",
+    "language": "en",
+    "filename": "g1-m2-l8-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex4-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex4",
+    "text": "Number bond: 10 = 7 + ?. Find the missing part.",
+    "language": "en",
+    "filename": "g1-m2-l8-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex5-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex5",
+    "text": "What is 6 + 4?",
+    "language": "en",
+    "filename": "g1-m2-l8-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex6-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex6",
+    "text": "Find the missing number: ? + 5 = 9",
+    "language": "en",
+    "filename": "g1-m2-l8-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex7-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex7",
+    "text": "A pond has 8 ducks. 3 ducks swim away. How many ducks are left in the pond?",
+    "language": "en",
+    "filename": "g1-m2-l8-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m2-l8-ex8-en",
+    "lessonId": "g1-m2-l8-cpa",
+    "exerciseId": "g1-m2-l8-ex8",
+    "text": "Final Challenge! Match fact families",
+    "language": "en",
+    "filename": "g1-m2-l8-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex1-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex1",
+    "text": "Look at the groups: 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦 (one group of 10) and 🟦🟦🟦 (3 ones). How many total?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex2-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex2",
+    "text": "Count: 🟨🟨🟨🟨🟨🟨🟨🟨🟨🟨 (1 ten) and 🟨🟨🟨🟨🟨 (5 ones). How many?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex3-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex3",
+    "text": "The ten frame shows a number. How many tens and ones?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex4-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex4",
+    "text": "Match the numbers with tens and ones",
+    "language": "en",
+    "filename": "g1-m3-l1-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex5-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex5",
+    "text": "What number has 1 ten and 7 ones?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex6-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex6",
+    "text": "In the number 18, what does the 1 represent?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex7-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex7",
+    "text": "A box has 1 bag of 10 marbles and 4 loose marbles. How many marbles in total?",
+    "language": "en",
+    "filename": "g1-m3-l1-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l1-ex8-en",
+    "lessonId": "g1-m3-l1-cpa",
+    "exerciseId": "g1-m3-l1-ex8",
+    "text": "Match numbers with their place value",
+    "language": "en",
+    "filename": "g1-m3-l1-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex1-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex1",
+    "text": "I have 2 ten-rods 🟫🟫 and 3 unit cubes 🟦🟦🟦. What number?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex2-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex2",
+    "text": "Count: 🟫🟫🟫 (3 tens) and 🟦🟦🟦🟦🟦 (5 ones). Total?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex3-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex3",
+    "text": "Which shows 27?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex4-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex4",
+    "text": "Match numbers with base-10 blocks",
+    "language": "en",
+    "filename": "g1-m3-l2-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex5-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex5",
+    "text": "What number has 4 tens and 2 ones?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex6-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex6",
+    "text": "In 56, how many tens?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex7-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex7",
+    "text": "A store has 3 boxes of 10 pencils and 7 loose pencils. How many pencils total?",
+    "language": "en",
+    "filename": "g1-m3-l2-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l2-ex8-en",
+    "lessonId": "g1-m3-l2-cpa",
+    "exerciseId": "g1-m3-l2-ex8",
+    "text": "Match numbers with representations",
+    "language": "en",
+    "filename": "g1-m3-l2-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex1-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex1",
+    "text": "Which is greater: 23 or 19?",
+    "language": "en",
+    "filename": "g1-m3-l3-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex2-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex2",
+    "text": "Compare: 🟫🟫🟫 (3 tens) vs 🟫🟫 (2 tens). Which is more?",
+    "language": "en",
+    "filename": "g1-m3-l3-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex3-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex3",
+    "text": "Look at bar models. Which number is greater?",
+    "language": "en",
+    "filename": "g1-m3-l3-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex4-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex4",
+    "text": "Drag the correct symbol",
+    "language": "en",
+    "filename": "g1-m3-l3-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex5-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex5",
+    "text": "Which symbol is correct? 56 ___ 48",
+    "language": "en",
+    "filename": "g1-m3-l3-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex6-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m3-l3-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex7-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex7",
+    "text": "Tom has 35 stickers. Lisa has 42 stickers. Who has more stickers?",
+    "language": "en",
+    "filename": "g1-m3-l3-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l3-ex8-en",
+    "lessonId": "g1-m3-l3-cpa",
+    "exerciseId": "g1-m3-l3-ex8",
+    "text": "Sort these numbers from smallest to largest",
+    "language": "en",
+    "filename": "g1-m3-l3-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex1-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex1",
+    "text": "Put these numbers in order from smallest to largest",
+    "language": "en",
+    "filename": "g1-m3-l4-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex2-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex2",
+    "text": "What number comes BETWEEN 34 and 36?",
+    "language": "en",
+    "filename": "g1-m3-l4-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex3-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex3",
+    "text": "What number comes AFTER 49?",
+    "language": "en",
+    "filename": "g1-m3-l4-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex4-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex4",
+    "text": "Fill in: 57, 58, ___, 60",
+    "language": "en",
+    "filename": "g1-m3-l4-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex5-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex5",
+    "text": "Sort from smallest to largest",
+    "language": "en",
+    "filename": "g1-m3-l4-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex6-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex6",
+    "text": "Sort from largest to smallest (countdown!)",
+    "language": "en",
+    "filename": "g1-m3-l4-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex7-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex7",
+    "text": "Three friends ran a race. Anna: 45 seconds, Ben: 38 seconds, Cara: 52 seconds. Who was fastest?",
+    "language": "en",
+    "filename": "g1-m3-l4-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l4-ex8-en",
+    "lessonId": "g1-m3-l4-cpa",
+    "exerciseId": "g1-m3-l4-ex8",
+    "text": "What is the missing number? 75, 80, 85, ___, 95",
+    "language": "en",
+    "filename": "g1-m3-l4-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex1-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex1",
+    "text": "Count by 2s: 👟👟 👟👟 👟👟 👟👟. How many shoes?",
+    "language": "en",
+    "filename": "g1-m3-l5-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex2-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex2",
+    "text": "Count by 5s: 🖐️🖐️🖐️ (3 hands). How many fingers?",
+    "language": "en",
+    "filename": "g1-m3-l5-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex3-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex3",
+    "text": "Skip count by 2s. What comes next? 2, 4, 6, ___",
+    "language": "en",
+    "filename": "g1-m3-l5-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex4-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex4",
+    "text": "Skip count by 5s. Fill in: 5, 10, ___, 20",
+    "language": "en",
+    "filename": "g1-m3-l5-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex5-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex5",
+    "text": "Skip count by 10s. What comes next? 10, 20, 30, ___",
+    "language": "en",
+    "filename": "g1-m3-l5-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex6-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex6",
+    "text": "Which pattern shows skip counting by 2s?",
+    "language": "en",
+    "filename": "g1-m3-l5-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex7-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex7",
+    "text": "A store has bags of 10 candies. If you buy 5 bags, how many candies?",
+    "language": "en",
+    "filename": "g1-m3-l5-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l5-ex8-en",
+    "lessonId": "g1-m3-l5-cpa",
+    "exerciseId": "g1-m3-l5-ex8",
+    "text": "Match skip counting patterns",
+    "language": "en",
+    "filename": "g1-m3-l5-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex1-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex1",
+    "text": "What pattern do you see? 🔴🔵🔴🔵🔴___",
+    "language": "en",
+    "filename": "g1-m3-l6-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex2-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex2",
+    "text": "Find the pattern: 3, 6, 9, ___. What comes next?",
+    "language": "en",
+    "filename": "g1-m3-l6-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex3-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex3",
+    "text": "Pattern: 10, 15, 20, ___. What's next?",
+    "language": "en",
+    "filename": "g1-m3-l6-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex4-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex4",
+    "text": "Which shows a growing pattern?",
+    "language": "en",
+    "filename": "g1-m3-l6-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex5-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex5",
+    "text": "Pattern: 20, 18, 16, ___. What's next?",
+    "language": "en",
+    "filename": "g1-m3-l6-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex6-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex6",
+    "text": "What rule makes this pattern? 5, 10, 15, 20",
+    "language": "en",
+    "filename": "g1-m3-l6-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex7-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex7",
+    "text": "A plant grows 2 cm each week. Week 1: 5cm, Week 2: 7cm, Week 3: 9cm. How tall in Week 4?",
+    "language": "en",
+    "filename": "g1-m3-l6-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l6-ex8-en",
+    "lessonId": "g1-m3-l6-cpa",
+    "exerciseId": "g1-m3-l6-ex8",
+    "text": "Match patterns with rules",
+    "language": "en",
+    "filename": "g1-m3-l6-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex1-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex1",
+    "text": "What number has 3 tens and 7 ones?",
+    "language": "en",
+    "filename": "g1-m3-l7-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex2-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex2",
+    "text": "In 64, how many tens?",
+    "language": "en",
+    "filename": "g1-m3-l7-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex3-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex3",
+    "text": "Which is greater: 52 or 48?",
+    "language": "en",
+    "filename": "g1-m3-l7-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex4-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex4",
+    "text": "Sort from smallest to largest",
+    "language": "en",
+    "filename": "g1-m3-l7-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex5-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex5",
+    "text": "Skip count by 5s: 25, 30, ___, 40",
+    "language": "en",
+    "filename": "g1-m3-l7-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex6-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex6",
+    "text": "Pattern: 12, 14, 16, ___. What's next?",
+    "language": "en",
+    "filename": "g1-m3-l7-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex7-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex7",
+    "text": "A box has 4 bags of 10 marbles and 6 loose marbles. How many marbles total?",
+    "language": "en",
+    "filename": "g1-m3-l7-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l7-ex8-en",
+    "lessonId": "g1-m3-l7-cpa",
+    "exerciseId": "g1-m3-l7-ex8",
+    "text": "Match numbers with place value",
+    "language": "en",
+    "filename": "g1-m3-l7-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex1-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex1",
+    "text": "What number has 5 tens and 8 ones?",
+    "language": "en",
+    "filename": "g1-m3-l8-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex2-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex2",
+    "text": "In 73, what does the 7 represent?",
+    "language": "en",
+    "filename": "g1-m3-l8-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex3-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex3",
+    "text": "Which symbol is correct? 67 ___ 76",
+    "language": "en",
+    "filename": "g1-m3-l8-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex4-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex4",
+    "text": "Sort these numbers from smallest to largest",
+    "language": "en",
+    "filename": "g1-m3-l8-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex5-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex5",
+    "text": "Skip count by 10s: 30, 40, 50, ___",
+    "language": "en",
+    "filename": "g1-m3-l8-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex6-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex6",
+    "text": "Pattern: 15, 20, 25, ___. What's next?",
+    "language": "en",
+    "filename": "g1-m3-l8-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex7-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex7",
+    "text": "A store has 6 boxes of 10 crayons and 4 loose crayons. How many crayons total?",
+    "language": "en",
+    "filename": "g1-m3-l8-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m3-l8-ex8-en",
+    "lessonId": "g1-m3-l8-cpa",
+    "exerciseId": "g1-m3-l8-ex8",
+    "text": "Final Challenge! Match numbers with place value",
+    "language": "en",
+    "filename": "g1-m3-l8-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex1-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex1",
+    "text": "To add 8 + 5, we can make 10 first. 8 + 2 = 10, then add 3 more. What is 8 + 5?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex2-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex2",
+    "text": "Use make 10: 9 + 4. First 9 + 1 = 10, then add 3. What is 9 + 4?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex3-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex3",
+    "text": "Look at the number bond. It shows 7 + 6 = ?. How can we make 10?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex4-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex4",
+    "text": "Match the make 10 strategy",
+    "language": "en",
+    "filename": "g1-m4-l1-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex5-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex5",
+    "text": "What is 6 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex6-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex6",
+    "text": "What is 9 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex7-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex7",
+    "text": "Tom has 8 red marbles and 6 blue marbles. How many marbles does he have?",
+    "language": "en",
+    "filename": "g1-m4-l1-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l1-ex8-en",
+    "lessonId": "g1-m4-l1-cpa",
+    "exerciseId": "g1-m4-l1-ex8",
+    "text": "Match problems with answers using make 10",
+    "language": "en",
+    "filename": "g1-m4-l1-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex1-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex1",
+    "text": "Use counters: 🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵🔵 (13) + 🔵🔵🔵 (3). How many total?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex2-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex2",
+    "text": "Count: 14 + 5 = ?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex3-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex3",
+    "text": "Look at the ten frame showing 12 + 4. What is the answer?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex4-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex4",
+    "text": "Match the teen addition problems",
+    "language": "en",
+    "filename": "g1-m4-l2-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex5-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex5",
+    "text": "What is 16 + 3?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex6-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex6",
+    "text": "What is 17 + 2?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex7-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex7",
+    "text": "Sarah has 14 crayons. Her friend gives her 5 more. How many crayons does Sarah have now?",
+    "language": "en",
+    "filename": "g1-m4-l2-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l2-ex8-en",
+    "lessonId": "g1-m4-l2-cpa",
+    "exerciseId": "g1-m4-l2-ex8",
+    "text": "Match teen addition problems with answers",
+    "language": "en",
+    "filename": "g1-m4-l2-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex1-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex1",
+    "text": "I have 15 blocks: 🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦. I take away 3. How many left?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex2-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex2",
+    "text": "What is 17 - 5?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex3-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex3",
+    "text": "Look at the ten frame showing 14 - 6. What is the answer?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex4-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex4",
+    "text": "Match the subtraction problems",
+    "language": "en",
+    "filename": "g1-m4-l3-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex5-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex5",
+    "text": "What is 13 - 4?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex6-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex6",
+    "text": "What is 20 - 8?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex7-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex7",
+    "text": "Mike had 18 stickers. He gave 9 to his sister. How many stickers does Mike have left?",
+    "language": "en",
+    "filename": "g1-m4-l3-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l3-ex8-en",
+    "lessonId": "g1-m4-l3-cpa",
+    "exerciseId": "g1-m4-l3-ex8",
+    "text": "Match subtraction problems with answers",
+    "language": "en",
+    "filename": "g1-m4-l3-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex1-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex1",
+    "text": "If 8 + 7 = 15, then what is 15 - 7?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex2-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex2",
+    "text": "If 9 + 6 = 15, what is 15 - 9?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex3-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex3",
+    "text": "Look at the number bond: 13 = 7 + 6. Which subtraction fact matches?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex4-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex4",
+    "text": "Match related facts",
+    "language": "en",
+    "filename": "g1-m4-l4-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex5-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex5",
+    "text": "Complete the fact family: 7 + 8 = 15, 8 + 7 = 15, 15 - 7 = 8, 15 - 8 = ?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex6-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex6",
+    "text": "If 12 - 5 = 7, what is 5 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex7-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex7",
+    "text": "Emma knows that 6 + 9 = 15. She needs to solve 15 - 6. What is the answer?",
+    "language": "en",
+    "filename": "g1-m4-l4-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l4-ex8-en",
+    "lessonId": "g1-m4-l4-cpa",
+    "exerciseId": "g1-m4-l4-ex8",
+    "text": "Match addition and subtraction fact families",
+    "language": "en",
+    "filename": "g1-m4-l4-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex1-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex1",
+    "text": "There are 8 red apples 🍎 and 7 green apples 🍏. How many apples in total?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex2-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex2",
+    "text": "Ben has 12 toy cars. He gets 6 more for his birthday. How many toy cars does Ben have now?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex3-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex3",
+    "text": "Look at the bar model. There are 16 birds. 9 fly away. How many birds are left?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex4-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex4",
+    "text": "Match the word problem with the correct operation",
+    "language": "en",
+    "filename": "g1-m4-l5-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex5-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex5",
+    "text": "Anna has 15 flowers. She gives 8 to her mom. How many flowers does Anna have left?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex6-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex6",
+    "text": "There are 9 boys and 8 girls in the class. How many students in total?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex7-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex7",
+    "text": "Jack has 13 stickers. He uses 5 stickers to decorate his notebook. Then his friend gives him 4 more stickers. How many stickers does Jack have now?",
+    "language": "en",
+    "filename": "g1-m4-l5-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l5-ex8-en",
+    "lessonId": "g1-m4-l5-cpa",
+    "exerciseId": "g1-m4-l5-ex8",
+    "text": "Match word problems with answers",
+    "language": "en",
+    "filename": "g1-m4-l5-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex1-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex1",
+    "text": "To add 9 + 7, you can think: 9 + 1 = 10, then 10 + 6 = 16. What is 9 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex2-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex2",
+    "text": "Use doubles: 8 + 8 = 16, so 8 + 9 = ?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex3-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex3",
+    "text": "Which strategy helps solve 7 + 8?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex4-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex4",
+    "text": "Match the mental math strategy",
+    "language": "en",
+    "filename": "g1-m4-l6-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex5-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex5",
+    "text": "Use any strategy: What is 6 + 9?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex6-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex6",
+    "text": "Quick! What is 7 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex7-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex7",
+    "text": "Maya needs to solve 8 + 6 quickly. She thinks: 8 + 2 = 10, then 10 + 4 = 14. What is 8 + 6?",
+    "language": "en",
+    "filename": "g1-m4-l6-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l6-ex8-en",
+    "lessonId": "g1-m4-l6-cpa",
+    "exerciseId": "g1-m4-l6-ex8",
+    "text": "Match problems with the best strategy",
+    "language": "en",
+    "filename": "g1-m4-l6-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex1-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex1",
+    "text": "Use make 10: What is 8 + 6?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex2-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex2",
+    "text": "What is 16 - 7?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex3-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex3",
+    "text": "If 7 + 9 = 16, what is 16 - 9?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex4-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex4",
+    "text": "Sort by operation type",
+    "language": "en",
+    "filename": "g1-m4-l7-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex5-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex5",
+    "text": "What is 13 + 5?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex6-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex6",
+    "text": "What is 20 - 7?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex7-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex7",
+    "text": "There are 11 red balloons and 7 blue balloons. How many balloons in total?",
+    "language": "en",
+    "filename": "g1-m4-l7-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l7-ex8-en",
+    "lessonId": "g1-m4-l7-cpa",
+    "exerciseId": "g1-m4-l7-ex8",
+    "text": "Sort these answers from smallest to largest",
+    "language": "en",
+    "filename": "g1-m4-l7-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex1-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex1",
+    "text": "What is 9 + 6?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex2-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex2",
+    "text": "What is 14 - 6?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex3-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex3",
+    "text": "Which fact is related to 8 + 9 = 17?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex4-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex4",
+    "text": "Use any strategy: What is 7 + 8?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex5-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex5",
+    "text": "What is 18 - 9?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex6-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex6",
+    "text": "What is 12 + 7?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex7-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex7",
+    "text": "A basket has 13 apples. Mom adds 6 more apples. Then the family eats 5 apples. How many apples are left in the basket?",
+    "language": "en",
+    "filename": "g1-m4-l8-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m4-l8-ex8-en",
+    "lessonId": "g1-m4-l8-cpa",
+    "exerciseId": "g1-m4-l8-ex8",
+    "text": "Final challenge: Match all problems with answers",
+    "language": "en",
+    "filename": "g1-m4-l8-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex1-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex1",
+    "text": "Look at these lines. Which is longer?",
+    "language": "en",
+    "filename": "g1-m5-l1-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex2-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex2",
+    "text": "Which is longer? 🚗 or 🚌",
+    "language": "en",
+    "filename": "g1-m5-l1-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex3-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex3",
+    "text": "Which ribbon is the longest? 🔴 or 🔵 or 🟢",
+    "language": "en",
+    "filename": "g1-m5-l1-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex4-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex4",
+    "text": "Sort these from shortest to longest",
+    "language": "en",
+    "filename": "g1-m5-l1-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex5-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex5",
+    "text": "Which word describes something LONGER?",
+    "language": "en",
+    "filename": "g1-m5-l1-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex6-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m5-l1-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex7-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex7",
+    "text": "Tom has a rope that is 5 steps long. Lisa has a rope that is 8 steps long. Whose rope is longer?",
+    "language": "en",
+    "filename": "g1-m5-l1-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l1-ex8-en",
+    "lessonId": "g1-m5-l1-cpa",
+    "exerciseId": "g1-m5-l1-ex8",
+    "text": "Match objects with their length comparison",
+    "language": "en",
+    "filename": "g1-m5-l1-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex1-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex1",
+    "text": "A pencil is 📎📎📎📎📎 (5 paper clips long). How many paper clips?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex2-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex2",
+    "text": "Count the blocks: 🟦🟦🟦🟦🟦🟦🟦. The book is how many blocks long?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex3-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex3",
+    "text": "Look at the picture. The desk is 10 hands long. The chair is 6 hands long. Which is longer?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex4-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex4",
+    "text": "Match objects with their measurements",
+    "language": "en",
+    "filename": "g1-m5-l2-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex5-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex5",
+    "text": "A table is 15 paper clips long. How many paper clips?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex6-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex6",
+    "text": "Which unit would you use to measure a book?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex7-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex7",
+    "text": "Sarah measured her crayon with blocks. It was 6 blocks long. Then she measured her pencil. It was 9 blocks long. How much longer is the pencil?",
+    "language": "en",
+    "filename": "g1-m5-l2-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l2-ex8-en",
+    "lessonId": "g1-m5-l2-cpa",
+    "exerciseId": "g1-m5-l2-ex8",
+    "text": "Match measurements",
+    "language": "en",
+    "filename": "g1-m5-l2-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex1-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex1",
+    "text": "The clock shows 🕐. The short hand points to 1. What time is it?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex2-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex2",
+    "text": "Look at the clock 🕕. What time is it?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex3-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex3",
+    "text": "The picture shows a clock. The short hand points to 3. The long hand points to 12. What time?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex4-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex4",
+    "text": "Match the clock with the time",
+    "language": "en",
+    "filename": "g1-m5-l3-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex5-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex5",
+    "text": "The clock shows 8 o'clock. What number does the short hand point to?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex6-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex6",
+    "text": "When it's o'clock, where does the long hand point?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex7-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex7",
+    "text": "Emma wakes up at 7 o'clock. She eats breakfast at 8 o'clock. How much time passed?",
+    "language": "en",
+    "filename": "g1-m5-l3-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l3-ex8-en",
+    "lessonId": "g1-m5-l3-cpa",
+    "exerciseId": "g1-m5-l3-ex8",
+    "text": "Match activities with times",
+    "language": "en",
+    "filename": "g1-m5-l3-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex1-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex1",
+    "text": "The clock shows 🕜. The short hand is between 1 and 2. The long hand points to 6. What time?",
+    "language": "en",
+    "filename": "g1-m5-l4-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex2-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex2",
+    "text": "Look at 🕥. What time is it?",
+    "language": "en",
+    "filename": "g1-m5-l4-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex3-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex3",
+    "text": "When it's half past, where does the long hand point?",
+    "language": "en",
+    "filename": "g1-m5-l4-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex4-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex4",
+    "text": "Match the time",
+    "language": "en",
+    "filename": "g1-m5-l4-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex5-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex5",
+    "text": "It's half past 5. Write the time: 5:__",
+    "language": "en",
+    "filename": "g1-m5-l4-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex6-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex6",
+    "text": "Is this correct?",
+    "language": "en",
+    "filename": "g1-m5-l4-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex7-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex7",
+    "text": "School starts at 8:00. Recess is at 10:30. How much time from start to recess?",
+    "language": "en",
+    "filename": "g1-m5-l4-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l4-ex8-en",
+    "lessonId": "g1-m5-l4-cpa",
+    "exerciseId": "g1-m5-l4-ex8",
+    "text": "Match times",
+    "language": "en",
+    "filename": "g1-m5-l4-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex1-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex1",
+    "text": "Count the tally marks: |||| means 4. How many?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex2-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex2",
+    "text": "Count: |||| || (5 + 2). How many total?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex3-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex3",
+    "text": "Look at the tally chart. Red: |||| |, Blue: |||. Which color has more?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex4-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex4",
+    "text": "Match the tally marks with numbers",
+    "language": "en",
+    "filename": "g1-m5-l5-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex5-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex5",
+    "text": "A tally chart shows: Dogs |||| ||, Cats |||| ||||. How many dogs?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex6-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex6",
+    "text": "Same chart: Dogs |||| ||, Cats |||| ||||. How many cats?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex7-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex7",
+    "text": "Students voted for favorite fruit. Apples: |||| |||, Bananas: |||| |. How many more students chose apples?",
+    "language": "en",
+    "filename": "g1-m5-l5-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l5-ex8-en",
+    "lessonId": "g1-m5-l5-cpa",
+    "exerciseId": "g1-m5-l5-ex8",
+    "text": "Match data with tally marks",
+    "language": "en",
+    "filename": "g1-m5-l5-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex1-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex1",
+    "text": "Look at the graph. Apples: 🍎🍎🍎, Bananas: 🍌🍌. How many apples?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex2-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex2",
+    "text": "Count the pictures. Cars: 🚗🚗🚗🚗🚗. How many cars?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex3-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex3",
+    "text": "Picture graph shows: Red flowers 🌹🌹🌹🌹, Blue flowers 🌸🌸. Which has more?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex4-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex4",
+    "text": "Match the graph with the count",
+    "language": "en",
+    "filename": "g1-m5-l6-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex5-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex5",
+    "text": "Graph shows: Dogs 🐕🐕🐕🐕🐕🐕, Cats 🐈🐈🐈🐈. How many total pets?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex6-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex6",
+    "text": "Same graph: Dogs 🐕🐕🐕🐕🐕🐕, Cats 🐈🐈🐈🐈. How many more dogs?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex7-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex7",
+    "text": "Students chose sports. Soccer ⚽⚽⚽⚽⚽⚽⚽, Basketball 🏀🏀🏀🏀. Baseball ⚾⚾⚾⚾⚾. Which sport is most popular?",
+    "language": "en",
+    "filename": "g1-m5-l6-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l6-ex8-en",
+    "lessonId": "g1-m5-l6-cpa",
+    "exerciseId": "g1-m5-l6-ex8",
+    "text": "Sort these from least to most",
+    "language": "en",
+    "filename": "g1-m5-l6-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex1-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex1",
+    "text": "Which is longer: a pencil or a crayon?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex2-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex2",
+    "text": "A book is 📎📎📎📎📎📎 (6 paper clips long). How many?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex3-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex3",
+    "text": "What time is 🕒?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex4-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex4",
+    "text": "Match concepts",
+    "language": "en",
+    "filename": "g1-m5-l7-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex5-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex5",
+    "text": "Tally chart: Red |||| ||, Blue ||||. How many red?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex6-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex6",
+    "text": "What time is half past 4?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex7-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex7",
+    "text": "Picture graph: Apples 🍎🍎🍎🍎🍎, Oranges 🍊🍊🍊. How many more apples than oranges?",
+    "language": "en",
+    "filename": "g1-m5-l7-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l7-ex8-en",
+    "lessonId": "g1-m5-l7-cpa",
+    "exerciseId": "g1-m5-l7-ex8",
+    "text": "Match review concepts",
+    "language": "en",
+    "filename": "g1-m5-l7-ex8-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex1-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex1",
+    "text": "A rope is 10 blocks long. A string is 6 blocks long. Which is longer?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex1-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex2-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex2",
+    "text": "A desk is 📎📎📎📎📎📎📎📎📎📎📎📎 (12 paper clips). How many?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex2-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex3-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex3",
+    "text": "The clock shows 🕘. What time is it?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex3-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex4-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex4",
+    "text": "What time is half past 7? Write: 7:__",
+    "language": "en",
+    "filename": "g1-m5-l8-ex4-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex5-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex5",
+    "text": "Tally chart shows: Red |||| ||||, Blue |||| ||. How many red?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex5-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex6-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex6",
+    "text": "Picture graph: Dogs 🐕🐕🐕🐕🐕🐕🐕, Cats 🐈🐈🐈🐈🐈. How many total?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex6-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex7-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex7",
+    "text": "Tom measured his pencil with blocks. It was 8 blocks. His eraser was 3 blocks. He wants to know the total length if he puts them end to end. What is the total?",
+    "language": "en",
+    "filename": "g1-m5-l8-ex7-en.mp3"
+  },
+  {
+    "id": "g1-m5-l8-ex8-en",
+    "lessonId": "g1-m5-l8-cpa",
+    "exerciseId": "g1-m5-l8-ex8",
+    "text": "Sort these skills by module topic",
+    "language": "en",
+    "filename": "g1-m5-l8-ex8-en.mp3"
+  }
+]

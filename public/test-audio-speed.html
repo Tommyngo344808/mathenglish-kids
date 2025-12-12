@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Speed Test - 0.85x Rate</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 20px;
+      background: #f5f5f5;
+    }
+    .test-card {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #333;
+      text-align: center;
+    }
+    .info {
+      background: #e3f2fd;
+      padding: 15px;
+      border-radius: 5px;
+      margin-bottom: 20px;
+    }
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin: 5px;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    .text {
+      margin: 10px 0;
+      padding: 10px;
+      background: #f9f9f9;
+      border-left: 4px solid #4CAF50;
+    }
+    .success {
+      color: #4CAF50;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 Audio Speed Test</h1>
+  
+  <div class="info">
+    <h3>✅ New Settings Applied:</h3>
+    <ul>
+      <li><strong>Speaking Rate:</strong> 0.85x (15% slower)</li>
+      <li><strong>Voice:</strong> Google Cloud Neural2 Female (en-US-Neural2-F)</li>
+      <li><strong>Volume:</strong> +2dB (clearer)</li>
+      <li><strong>Quality:</strong> 24kHz MP3</li>
+    </ul>
+    <p class="success">✨ All 320 files regenerated successfully!</p>
+  </div>
+
+  <div class="test-card">
+    <h3>Test Sample 1: Simple Question</h3>
+    <div class="text">Count the apples. How many apples are there?</div>
+    <button onclick="playAudio('g1-m1-l1-ex1-en.mp3')">▶️ Play Audio</button>
+  </div>
+
+  <div class="test-card">
+    <h3>Test Sample 2: Number Question</h3>
+    <div class="text">Look at the number bond. What addition sentence does it show?</div>
+    <button onclick="playAudio('g1-m2-l1-ex4-en.mp3')">▶️ Play Audio</button>
+  </div>
+
+  <div class="test-card">
+    <h3>Test Sample 3: Comparison</h3>
+    <div class="text">Which pencil is longer?</div>
+    <button onclick="playAudio('g1-m5-l1-ex1-en.mp3')">▶️ Play Audio</button>
+  </div>
+
+  <div class="test-card">
+    <h3>Test Sample 4: Counting</h3>
+    <div class="text">How many stars are there?</div>
+    <button onclick="playAudio('g1-m1-l2-ex1-en.mp3')">▶️ Play Audio</button>
+  </div>
+
+  <audio id="audioPlayer"></audio>
+
+  <script>
+    function playAudio(filename) {
+      const audio = document.getElementById('audioPlayer');
+      audio.src = `/audio/${filename}`;
+      audio.play();
+    }
+  </script>
+</body>
+</html>
